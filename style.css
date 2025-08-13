@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('img/fondo.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Mensaje del centro más grande y centrado */
+.mensaje-central {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  text-shadow: 3px 3px 8px black;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 20px;
+}
+
+/* "Te amo" flotando */
+.te-amo {
+  position: absolute;
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffcccc;
+  text-shadow: 2px 2px 4px #000;
+  animation: flotar 10s linear infinite;
+}
+
+@keyframes flotar {
+  0% { top: -50px; opacity: 0; }
+  50% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+/* Corazones cayendo */
+.corazon {
+  position: absolute;
+  font-size: 25px;
+  color: pink;
+  text-shadow: 1px 1px 2px red;
+  animation: caerCorazon 8s linear infinite;
+}
+
+@keyframes caerCorazon {
+  0% {
+    top: -10px;
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+    transform: scale(1.2) rotate(360deg);
+  }
+}
+
+/* Monitos más grandes en las esquinas */
+.monito {
+  width: 150px;
+  height: auto;
+  position: absolute;
+}
+
+.esquina.arriba.izquierda { top: 10px; left: 10px; }
+.esquina.arriba.derecha { top: 10px; right: 10px; }
+.esquina.abajo.izquierda { bottom: 10px; left: 10px; }
+.esquina.abajo.derecha { bottom: 10px; right: 10px; }
